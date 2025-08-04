@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    height:100vh;
+    margin:0;
+    background-color: #ABD3F5;
+    font-family: roboto;
+}
+main{
+    max-height:100vh;
+    text-align:center;
+}
+h1{
+    width:25rem;
+    max-width: 95vw;
+    font-size: 2.5rem;
+}
+/* phone style */
+#container{
+    width:15rem;
+    margin: .5rem auto;
+    padding: 1rem;
+    flex-direction: column;
+    gap: .7rem;
+    position: relative;
+    text-align:center;
+    border: 10px solid #000;
+    border-bottom: 35px solid #000;
+    border-radius:2rem;
+    background-color: #fff;
+}
+#user-input{
+    height:2.5rem;
+    text-align:center;
+    border-radius: .5rem;
+    border: 2px solid #000;
+}
+#results-div{
+    width:100%;
+    height:15rem;
+    padding:1rem;
+    overflow: auto;
+}
+p{
+    word-wrap: break-word;
+    word-break: break-all;
+}
+#btns{
+    gap:2rem;
+}
+#btns button{
+    padding:.5rem 1rem;
+    border:1px solid #000;
+    border-radius:1rem;
+    color:#000;
+    background-color:#cdabf5;
+    cursor: pointer;
+}
+#btns button:hover{
+    color:#cdabf5;
+    background-color:#000;
+}
+/* phone's button style */
+#circle{
+    width:1.5rem;
+    height:1.5rem;
+    position: absolute;
+    bottom:-1.8rem;
+    right: 6rem;
+    border-radius:50%;
+    border: 2px solid#fff;
+}
+/* End of phone style */
+
+/* flexbox */
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* valid and invalid styles */
+.valid{
+    color:green;
+}
+.invalid{
+    color: red;
+}
